@@ -1,0 +1,11 @@
+<svg viewBox="0 0 375 524" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.000000" height="524.000000" fill="none">
+	<defs>
+		<linearGradient id="paint_linear_2" x1="187.5" x2="187.5" y1="0" y2="524" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(207,218,220)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(103,173,161)" offset="1" stop-opacity="0.5" />
+		</linearGradient>
+	</defs>
+	<rect id="Frame 1" width="375.000000" height="524.000000" x="0.000000" y="0.000000" fill="url(#paint_linear_2)" fill-opacity="0.5" />
+	<ellipse id="Ellipse 6" rx="124.500000" ry="76.638649" cx="125" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.760511,0.649325,0.649325,0.760511,322,149)" />
+	<ellipse id="Ellipse 7" rx="250.165176" ry="154.187790" cx="250.665176" cy="154.68779" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.760511,0.649325,0.649325,0.760511,381,0)" />
+</svg>

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 375 149" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.000000" height="149.000000" fill="none">
+	<defs>
+		<linearGradient id="paint_linear_0" x1="375" x2="-0.613677979" y1="0" y2="140.390625" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(122.926,193.702,181.569)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(103,173,161)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="paint_linear_1" x1="375" x2="-0.613677979" y1="0" y2="140.390625" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(122.926,193.702,181.569)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(103,173,161)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<clipPath id="clipPath_3">
+			<rect width="375.000000" height="149.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="desc" width="375.000000" height="149.000000" x="0.000000" y="0.000000" fill="url(#paint_linear_0)" />
+	<g id="Frame 246" customFrame="url(#clipPath_3)">
+		<rect id="Frame 246" width="375.000000" height="149.000000" x="0.000000" y="0.000000" fill="url(#paint_linear_1)" />
+		<ellipse id="Ellipse 18" rx="100.644920" ry="28.494877" cx="101.14492" cy="28.9948769" stroke="rgb(242.74,242.74,242.74)" stroke-opacity="0.5" stroke-width="1" transform="matrix(0.5,0.866025,-0.866025,0.5,-34.7793,-101.667)" />
+		<ellipse id="Ellipse 19" rx="100.644920" ry="28.494877" cx="101.14492" cy="28.9948769" stroke="rgb(242.74,242.74,242.74)" stroke-opacity="0.5" stroke-width="1" transform="matrix(0.5,0.866025,-0.866025,0.5,359.221,55.333)" />
+	</g>
+</svg>
