@@ -1,0 +1,13 @@
+<svg viewBox="0 0 1440 529" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440.000000" height="529.000000" fill="none">
+	<defs>
+		<linearGradient id="paint_linear_6" x1="720" x2="720" y1="-1.61959544e-14" y2="529" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(235.738,247.644,245.603)" offset="0" stop-opacity="0.5" />
+			<stop stop-color="rgb(122.195,178.99,169.254)" offset="1" stop-opacity="0.5" />
+		</linearGradient>
+	</defs>
+	<rect id="hero" width="1440.000000" height="529.000000" x="0.000000" y="0.000000" fill="url(#paint_linear_6)" />
+	<ellipse id="Ellipse 1" rx="301.500000" ry="68.000000" cx="302" cy="68.5" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.76825,0.640149,-0.640149,-0.76825,1527.72,298.25)" />
+	<ellipse id="Ellipse 2" rx="301.500000" ry="68.000000" cx="302" cy="68.5" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.76825,0.640149,0.640149,-0.76825,1012,109.25)" />
+	<ellipse id="Ellipse 4" rx="301.500000" ry="215.931931" cx="302" cy="216.431931" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.789962,0.613155,0.613155,0.789962,94.0195,-332.056)" />
+	<ellipse id="Ellipse 3" rx="301.500000" ry="139.037643" cx="302" cy="139.537643" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.648875,0.760895,0.760895,-0.648875,472,353.896)" />
+</svg>

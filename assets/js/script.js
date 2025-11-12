@@ -17,4 +17,3 @@ const removeActiveClasses = (elements) => {
     el.classList.remove('active');
   });
 };
-//

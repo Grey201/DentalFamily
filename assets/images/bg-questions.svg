@@ -1,6 +1,6 @@
-<svg viewBox="0 0 646.329 954.671" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="646.328613" height="954.670654" fill="none" customFrame="#000000">
-	<rect id="questions" width="374.000000" height="816.000000" x="189.433594" y="0.000000" fill="rgb(255,255,255)" />
-	<ellipse id="Ellipse 19" rx="242.386261" ry="85.131294" cx="242.886261" cy="85.6312943" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.523932,-0.85176,0.85176,0.523932,299.434,789.765)" />
-	<ellipse id="Ellipse 17" rx="242.386261" ry="108.508614" cx="242.886261" cy="109.008614" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.523932,-0.85176,0.85176,0.523932,-62.5664,889.765)" />
-	<ellipse id="Ellipse 18" rx="242.386261" ry="85.131294" cx="242.886261" cy="85.6312943" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.523932,-0.85176,0.85176,0.523932,299.258,454.261)" />
+<svg viewBox="0 0 374 816" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.000000" height="816.000000" fill="none">
+	<rect id="questions" width="374.000000" height="816.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+	<ellipse id="Ellipse 19" rx="242.386246" ry="85.131287" cx="242.886246" cy="85.6312866" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.523932,-0.85176,0.85176,0.523932,110,789.765)" />
+	<ellipse id="Ellipse 17" rx="242.386246" ry="108.508606" cx="242.886246" cy="109.008606" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.523932,-0.85176,0.85176,0.523932,-252,889.765)" />
+	<ellipse id="Ellipse 18" rx="242.386246" ry="85.131287" cx="242.886246" cy="85.6312866" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.523932,-0.85176,0.85176,0.523932,109.825,454.261)" />
 </svg>

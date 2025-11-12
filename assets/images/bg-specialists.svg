@@ -1,0 +1,26 @@
+<svg viewBox="0 0 375 547" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.000000" height="547.000000" fill="none">
+	<defs>
+		<clipPath id="clipPath_0">
+			<rect width="826.000000" height="458.000000" x="-224.000000" y="79.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_1">
+			<rect width="376.000000" height="458.000000" x="0.000000" y="79.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_2">
+			<rect width="92.000000" height="40.000000" x="17.000000" y="79.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="specialists" width="375.000000" height="547.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+	<g id="Frame 221" customFrame="url(#clipPath_0)">
+		<rect id="Frame 221" width="826.000000" height="458.000000" x="-224.000000" y="79.000000" />
+		<g id="Frame 217" customFrame="url(#clipPath_1)">
+			<rect id="Frame 217" width="376.000000" height="458.000000" x="0.000000" y="79.000000" />
+			<ellipse id="Ellipse 9" rx="201.701782" ry="87.604729" cx="202.201782" cy="88.1047287" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.505088,0.863068,0.863068,0.505088,-19.7402,20)" />
+			<ellipse id="Ellipse 10" rx="174.330338" ry="75.678261" cx="174.830338" cy="76.1782608" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.505088,0.863068,0.863068,0.505088,330.429,10)" />
+			<ellipse id="Ellipse 11" rx="227.823273" ry="98.986557" cx="228.323273" cy="99.486557" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.691344,-0.722526,-0.722526,0.691344,602.282,510.939)" />
+			<g id="Frame 220" customFrame="url(#clipPath_2)">
+				<rect id="Frame 220" width="92.000000" height="40.000000" x="17.000000" y="79.000000" />
+			</g>
+		</g>
+	</g>
+</svg>

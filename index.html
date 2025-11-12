@@ -6,6 +6,7 @@
     <title>Dental Family</title>
     <link rel="stylesheet" href="./styles/normalize.css" />
     <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/media.css" />
   </head>
   <body>
     <header class="header">
@@ -78,53 +79,56 @@
       <section class="section section--why">
         <div class="container container--why">
           <h2 class="section__title">Почему выбирают именно нас?</h2>
-          <div class="card">
-            <img
-              class="card__icon"
-              src="./assets/icons/teeth4.svg"
-              alt="icon"
-            />
-            <h3 class="card__title">Подход к каждому члену семьи</h3>
-            <p class="section__descr">
-              Мы лечим и взрослых, и детей — от первых молочных зубов до сложной
-              взрослой стоматологии. Учитываем возраст, страхи и индивидуальные
-              особенности каждого пациента.
-            </p>
-          </div>
-          <div class="card">
-            <img
-              class="card__icon"
-              src="./assets/icons/teeth3.svg"
-              alt="icon"
-            />
-            <h3 class="card__title">Уютная атмосфера для всей семьи</h3>
-            <p class="section__descr">
-              Тёплый приём, приветливый персонал, чистота и детская игровая зона
-              создают ощущение безопасности и заботы — даже у самых маленьких.
-            </p>
-          </div>
-          <div class="card">
-            <img
-              class="card__icon"
-              src="./assets/icons/teeth1.svg"
-              alt="icon"
-            />
-            <h3 class="card__title">Безболезненное и щадящее лечение</h3>
-            <p class="section__descr">
-              Современные обезболивающие, бережное обращение и передовые
-              технологии позволяют лечить зубы максимально комфортно и без
-              стресса.
-            </p>
-          </div>
-          <div class="card">
-            <img class="card__icon" src="./assets/icons/teeth2.svg" />
-            <h3 class="card__title">Опытные и внимательные врачи</h3>
-            <p class="card__descr">
-              В нашей команде — сертифицированные стоматологи с большим опытом
-              работы. Они регулярно проходят обучение и находят подход к каждому
-              пациенту.
-            </p>
-          </div>
+          <ul class="cards">
+            <li class="card">
+              <img
+                class="card__icon"
+                src="./assets/icons/teeth4.svg"
+                alt="icon"
+              />
+              <h3 class="card__title">Подход к каждому члену семьи</h3>
+              <p class="section__descr">
+                Мы лечим и взрослых, и детей — от первых молочных зубов до
+                сложной взрослой стоматологии. Учитываем возраст, страхи и
+                индивидуальные особенности каждого пациента.
+              </p>
+            </li>
+            <li class="card">
+              <img
+                class="card__icon"
+                src="./assets/icons/teeth3.svg"
+                alt="icon"
+              />
+              <h3 class="card__title">Уютная атмосфера для всей семьи</h3>
+              <p class="section__descr">
+                Тёплый приём, приветливый персонал, чистота и детская игровая
+                зона создают ощущение безопасности и заботы — даже у самых
+                маленьких.
+              </p>
+            </li>
+            <li class="card">
+              <img
+                class="card__icon"
+                src="./assets/icons/teeth1.svg"
+                alt="icon"
+              />
+              <h3 class="card__title">Безболезненное и щадящее лечение</h3>
+              <p class="section__descr">
+                Современные обезболивающие, бережное обращение и передовые
+                технологии позволяют лечить зубы максимально комфортно и без
+                стресса.
+              </p>
+            </li>
+            <li class="card">
+              <img class="card__icon" src="./assets/icons/teeth2.svg" />
+              <h3 class="card__title">Опытные и внимательные врачи</h3>
+              <p class="card__descr">
+                В нашей команде — сертифицированные стоматологи с большим опытом
+                работы. Они регулярно проходят обучение и находят подход к
+                каждому пациенту.
+              </p>
+            </li>
+          </ul>
         </div>
       </section>
       <section class="section section--about">
@@ -133,7 +137,7 @@
             <ul class="slides">
               <li class="slide">
                 <img
-                  class="slide__image"
+                  class="slide__img"
                   src="./assets/images/office.png"
                   alt="office"
                 />
@@ -150,25 +154,26 @@
           <h3 class="section__title">
             «Дентал-Фэмили» – стоматология для взрослых и детей
           </h3>
-
-          <p class="section__descr section__descr--white">
-            «Дентал-Фэмили» в Чите оказывает широкий спектр услуг по диагностике
-            и лечению заболеваний зубов, дёсен и полости рта.
-          </p>
-          <p class="section__descr section__descr--white">
-            У нас вы можете получить консультацию специалистов по самым
-            востребованным и редким направлениям, пройти лечение в один визит.
-            Мы заботимся о квалификации врачей, предоставляя им возможность
-            обучения у ведущих экспертов в России и за рубежом.
-          </p>
-          <p class="section__descr section__descr--white">
-            Мы создаём комфорт для каждого пациента — от уютной атмосферы до
-            индивидуального подхода и внимательного отношения персонала.
-          </p>
-          <p class="section__descr section__descr--white">
-            «Дентал-Фэмили» — это место, где здоровье зубов и красивая улыбка
-            становятся результатом доверия, профессионализма и заботы.
-          </p>
+          <div class="section__descr section__descr--white">
+            <p>
+              «Дентал-Фэмили» в Чите оказывает широкий спектр услуг по
+              диагностике и лечению заболеваний зубов, дёсен и полости рта.
+            </p>
+            <p>
+              У нас вы можете получить консультацию специалистов по самым
+              востребованным и редким направлениям, пройти лечение в один визит.
+              Мы заботимся о квалификации врачей, предоставляя им возможность
+              обучения у ведущих экспертов в России и за рубежом.
+            </p>
+            <p>
+              Мы создаём комфорт для каждого пациента — от уютной атмосферы до
+              индивидуального подхода и внимательного отношения персонала.
+            </p>
+            <p>
+              «Дентал-Фэмили» — это место, где здоровье зубов и красивая улыбка
+              становятся результатом доверия, профессионализма и заботы.
+            </p>
+          </div>
         </div>
       </section>
       <section class="section section--specialists">
@@ -176,7 +181,11 @@
           <h2 class="section__title">Специалисты</h2>
           <div class="slider">
             <button class="button button--prev">
-              <img class="button__img" src="./assets/icons/arrow.svg" alt="" />
+              <img
+                class="button__img"
+                src="./assets/icons/arrow-in-circle.svg"
+                alt=""
+              />
             </button>
             <ul class="slides">
               <li class="slide">
@@ -201,35 +210,67 @@
               </li>
             </ul>
             <button class="button button--next">
-              <img class="button__img" src="./assets/icons/arrow.svg" alt="" />
+              <img
+                class="button__img"
+                src="./assets/icons/arrow-in-circle.svg"
+                alt="стрелка следующий"
+              />
             </button>
           </div>
         </div>
       </section>
       <section class="section section--discount">
         <div class="container container--discount">
+          <figure class="figure">
+            <img
+              src="./assets/images/girl.png"
+              alt="Улыбающаяся девочка"
+              class="figure__img"
+            />
+            <img
+              class="figure__logo"
+              src="./assets/images/logo.png"
+              alt="logo"
+              class="Логотип"
+            />
+          </figure>
           <div class="slider">
+            <button class="button button--prev">
+              <img
+                class="button__img"
+                src="./assets/icons/arrow.svg"
+                alt="стрелка предидущий"
+              />
+            </button>
             <ul class="slides">
               <li class="slide">
                 <h2 class="slide__title">СКИДКА 10%</h2>
-                <h3 class="slide__title">
+                <h3 class="slide__subtitle">
                   на лечение молочных и постоянных зубов
                 </h3>
-                <span
+                <span class="slide__note"
                   >*если лечатся двое и более членов семьи, только ближайшие
                   родственники (папа, мама, дети)
                 </span>
               </li>
             </ul>
+
             <div class="slider__dots">
               <span class="slider__dot active"></span>
               <span class="slider__dot"></span>
             </div>
+            <button class="button button--next">
+              <img
+                class="button__img"
+                src="./assets/icons/arrow.svg"
+                alt="стрелка следующий"
+              />
+            </button>
           </div>
         </div>
       </section>
       <section class="section section--schedule">
-        <div class="container conteiner--schedule">
+        <div class="container container--schedule">
           <h3 class="section__title">
             Оставьте заявку — мы свяжемся с вами, подберём удобное время и
             ответим на все вопросы!
@@ -256,14 +297,18 @@
             >
             <button class="button">Записаться на приём</button>
           </form>
-          <div class="container__img">
+          <figure class="figure">
             <img
               src="./assets/images/inspection.png"
               alt="inspection"
-              class="section__img"
+              class="figure__img"
             />
-            <img src="./assets/images/logo.png" alt="logo" class="logo" />
-          </div>
+            <img
+              src="./assets/images/logo.png"
+              alt="logo"
+              class="figure__logo"
+            />
+          </figure>
         </div>
       </section>
       <section class="section section--reviews">
@@ -272,7 +317,11 @@
 
           <div class="slider slider--arrow">
             <button class="button button--prev">
-              <!-- <img class="button__img" src="./assets/icons/arrow.svg" alt="" /> -->
+              <img
+                class="button__img"
+                src="./assets/icons/arrow-in-circle.svg"
+                alt="стрелка следующий"
+              />
             </button>
             <ul class="slides">
               <li class="slide">
@@ -288,9 +337,24 @@
                   >25 апреля 2024 г.</time
                 >
               </li>
+              <li class="slide">
+                <h3 class="slide__name">!ТестМария</h3>
+                <p class="slide__service">Услуга: удаление зуба</p>
+                <p class="slide__descr">
+                  !ТестОтличная клиника. Все очень вежливые и приветливые.
+                  внимателен.
+                </p>
+                <time class="slide__date" datetime="2024-04-25"
+                  >25 апреля 2024 г.</time
+                >
+              </li>
             </ul>
             <button class="button button--next">
-              <!-- <img class="button__img" src="./assets/icons/arrow.svg" alt="" /> -->
+              <img
+                class="button__img"
+                src="./assets/icons/arrow-in-circle.svg"
+                alt="стрелка следующий"
+              />
             </button>
           </div>
         </div>
@@ -316,7 +380,7 @@
             Оставьте заявку, наш специалист перезвонит вам и ответит на все
             интересующие вопросы.
           </p>
-          <button class="button button--light">
+          <button class="button button--light button--teeth">
             <span class="button__text">Записаться </span>
             <img
               class="button__icon"
@@ -333,6 +397,31 @@
           </a>
         </div>
       </section>
+      <nav class="footer__nav">
+        <ul nav class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link nav__link--active">Главная</a>
+          </li>
+          <li class="nav__item">
+            <a href="./pages/services.html" class="nav__link">Сервис</a>
+          </li>
+          <li class="nav__item">
+            <a href="./pages/pediatric.html" class="nav__link"
+              >Детская стоматология</a
+            >
+          </li>
+          <li class="nav__item">
+            <a href="./pages/specialists.html" class="nav__link">Специалисты</a>
+          </li>
+
+          <li class="nav__item">
+            <a href="./pages/contacts.html" class="nav__link">Контакты</a>
+          </li>
+          <li class="nav__item">
+            <a href="#" class="nav__link">Вакансии</a>
+          </li>
+        </ul>
+      </nav>
     </footer>
   </body>
 </html>

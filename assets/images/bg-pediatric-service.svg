@@ -1,18 +1,18 @@
-<svg viewBox="0 0 619.926 1737" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="619.926025" height="1737.000000" fill="none" customFrame="#000000">
+<svg viewBox="0 0 375 1737" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.000000" height="1737.000000" fill="none">
 	<defs>
-		<clipPath id="clipPath_0">
-			<rect width="205.000000" height="381.000000" x="384.249023" y="816.000000" fill="rgb(255,255,255)" />
+		<clipPath id="clipPath_2">
+			<rect width="205.000000" height="381.000000" x="247.000000" y="816.000000" fill="rgb(255,255,255)" />
 		</clipPath>
 	</defs>
-	<rect id="pediatric-service" width="375.000000" height="1737.000000" x="137.249023" y="0.000000" fill="rgb(255,255,255)" />
-	<ellipse id="Ellipse 9" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.422188,0.906508,0.906508,0.422188,179.582,12)" />
-	<ellipse id="Ellipse 8" rx="192.890656" ry="76.638649" cx="193.390656" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.76051,0.649326,0.649326,0.76051,252.4,205)" />
-	<ellipse id="Ellipse 11" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.813532,-0.58152,-0.58152,0.813532,419.77,549.596)" />
-	<ellipse id="Ellipse 10" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.999998,0.00191433,0.00191433,0.999998,398.75,597)" />
-	<ellipse id="Ellipse 12" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.52443,-0.851453,-0.851453,0.52443,648.846,512.082)" />
-	<ellipse id="Ellipse 13" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.705876,0.708335,0.708335,0.705876,236.66,1388)" />
-	<g id="Frame 243" customFrame="url(#clipPath_0)">
-		<rect id="Frame 243" width="205.000000" height="381.000000" x="384.249023" y="816.000000" />
-		<ellipse id="Ellipse 13" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.705876,0.708335,0.708335,0.705876,554.66,848)" />
+	<rect id="pediatric-service" width="375.000000" height="1737.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+	<ellipse id="Ellipse 9" rx="191.750473" ry="76.638641" cx="192.250473" cy="77.1386414" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.422188,0.906508,0.906508,0.422188,42.3329,12)" />
+	<ellipse id="Ellipse 8" rx="192.890656" ry="76.638649" cx="193.390656" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.76051,0.649326,0.649326,0.76051,115.151,205)" />
+	<ellipse id="Ellipse 11" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.813532,-0.58152,-0.58152,0.813532,282.521,549.596)" />
+	<ellipse id="Ellipse 10" rx="191.750473" ry="76.638641" cx="192.250473" cy="77.1386414" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.999998,0.00191433,0.00191433,0.999998,261.501,597)" />
+	<ellipse id="Ellipse 12" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.52443,-0.851453,-0.851453,0.52443,511.597,512.082)" />
+	<ellipse id="Ellipse 13" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.705876,0.708335,0.708335,0.705876,99.4111,1388)" />
+	<g id="Frame 243" customFrame="url(#clipPath_2)">
+		<rect id="Frame 243" width="205.000000" height="381.000000" x="247.000000" y="816.000000" />
+		<ellipse id="Ellipse 13" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.705876,0.708335,0.708335,0.705876,417.411,848)" />
 	</g>
 </svg>

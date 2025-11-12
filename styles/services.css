@@ -1,28 +1,26 @@
 .section--service {
   background: url(../assets/images/bg-service.svg) no-repeat;
+  background-size: cover;
   padding-top: 60px;
   margin: 0px 0 40px 0;
   .section__title {
-    margin-bottom: 0px;
+    margin-bottom: 12px;
   }
   .card {
+    border-top: 1px solid var(--brand-color);
+
     display: block;
-    padding: 12px 0 20px 0;
+    padding: 24px 0 20px 0;
   }
-  .divider {
-    margin: 0 0 24px 0;
-  }
-  .card__title {
-    /* margin-bottom: 12px; */
-  }
+
   .card__items {
     padding: 12px 0 20px;
     list-style-type: disc;
     padding-inline-start: 20px;
-
-    /* margin-block-start: 1em; */
   }
+
   .card__img {
     margin-bottom: 16px;
+    width: 100%;
   }
 }

@@ -1,13 +1,43 @@
-<svg viewBox="0 0 375 482" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.000000" height="482.000000" fill="none">
+<svg viewBox="0 0 375 482" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.000000" height="482.000000" fill="none" customFrame="#000000">
 	<defs>
-		<linearGradient id="paint_linear_1" x1="187.5" x2="187.5" y1="0" y2="482" gradientUnits="userSpaceOnUse">
-			<stop stop-color="rgb(236,248,246)" offset="0" stop-opacity="1" />
-			<stop stop-color="rgb(122,179,169)" offset="1" stop-opacity="0.5" />
+		<linearGradient id="paint_linear_6" x1="187.5" x2="187.5" y1="-1.47569945e-14" y2="482" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(235.738,247.644,245.603)" offset="0" stop-opacity="0.5" />
+			<stop stop-color="rgb(122.195,178.99,169.254)" offset="1" stop-opacity="0.5" />
 		</linearGradient>
+		<clipPath id="clipPath_17">
+			<rect width="375.000000" height="482.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_18">
+			<rect width="375.000000" height="40.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_19">
+			<rect width="375.000000" height="425.000000" x="0.000000" y="57.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_20">
+			<rect width="343.000000" height="195.000000" x="16.000000" y="57.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_21">
+			<rect width="343.000000" height="134.000000" x="16.000000" y="57.000000" fill="rgb(255,255,255)" />
+		</clipPath>
 	</defs>
-	<rect id="Frame 1" width="375.000000" height="482.000000" x="0.000000" y="0.000000" fill="url(#paint_linear_1)" fill-opacity="0.5" />
-	<ellipse id="Ellipse 2" rx="134.086731" ry="48.134041" cx="134.586731" cy="48.6340408" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.57501,0.818146,0.438551,-0.898706,229,73.9616)" />
-	<ellipse id="Ellipse 1" rx="120.794586" ry="59.678539" cx="121.294586" cy="60.1785393" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.828068,0.560628,-0.0908239,-0.995867,415,184.962)" />
-	<ellipse id="Ellipse 3" rx="134.086731" ry="76.812210" cx="134.586731" cy="77.3122101" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.57501,0.818146,0.438551,-0.898706,-42,331.962)" />
-	<ellipse id="Ellipse 4" rx="134.086731" ry="98.509850" cx="134.586731" cy="99.0098495" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.57501,0.818146,0.438551,-0.898706,-103,-60.0384)" />
+	<rect id="hero" width="375.000000" height="482.000000" x="0.000000" y="0.000000" />
+	<g id="Frame 201" clip-path="url(#clipPath_17)" customFrame="url(#clipPath_17)">
+		<rect id="Frame 201" width="375.000000" height="482.000000" x="0.000000" y="0.000000" fill="url(#paint_linear_6)" />
+		<g id="Frame 200" clip-path="url(#clipPath_18)" customFrame="url(#clipPath_18)">
+			<rect id="Frame 200" width="375.000000" height="40.000000" x="0.000000" y="0.000000" />
+		</g>
+		<g id="Frame 198" customFrame="url(#clipPath_19)">
+			<rect id="Frame 198" width="375.000000" height="425.000000" x="0.000000" y="57.000000" />
+			<g id="Frame 18" customFrame="url(#clipPath_20)">
+				<rect id="Frame 18" width="343.000000" height="195.000000" x="16.000000" y="57.000000" />
+				<ellipse id="Ellipse 2" rx="134.086731" ry="48.134041" cx="134.586731" cy="48.6340408" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.57501,0.818146,0.438551,-0.898706,227,65.415)" />
+				<ellipse id="Ellipse 1" rx="120.794586" ry="59.678539" cx="121.294586" cy="60.1785393" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.828068,0.560628,-0.0908239,-0.995867,413.812,176.859)" />
+				<ellipse id="Ellipse 3" rx="134.086731" ry="76.812210" cx="134.586731" cy="77.3122101" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.57501,0.818146,0.438551,-0.898706,-44,323.962)" />
+				<ellipse id="Ellipse 4" rx="134.086731" ry="98.509850" cx="134.586731" cy="99.0098495" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.57501,0.818146,0.438551,-0.898706,-105,-68.0381)" />
+				<g id="Frame 17" customFrame="url(#clipPath_21)">
+					<rect id="Frame 17" width="343.000000" height="134.000000" x="16.000000" y="57.000000" />
+				</g>
+			</g>
+		</g>
+	</g>
 </svg>

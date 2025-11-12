@@ -1,0 +1,23 @@
+<svg viewBox="0 0 1440 962" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440.000000" height="962.000000" fill="none">
+	<defs>
+		<clipPath id="clipPath_0">
+			<rect width="1120.000000" height="240.000000" x="128.000000" y="176.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_1">
+			<rect width="1120.000000" height="240.000000" x="128.000000" y="176.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="stages" width="1440.000000" height="962.000000" x="0.000000" y="0.000000" fill="rgb(243,243,243)" />
+	<g id="Frame 124" customFrame="url(#clipPath_0)">
+		<rect id="Frame 124" width="1120.000000" height="240.000000" x="128.000000" y="176.000000" />
+		<g id="Frame 121" customFrame="url(#clipPath_1)">
+			<rect id="Frame 121" width="1120.000000" height="240.000000" x="128.000000" y="176.000000" />
+			<ellipse id="Ellipse 9" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.422188,0.906508,0.906508,0.422188,11.332,60)" />
+			<ellipse id="Ellipse 8" rx="192.890656" ry="76.638649" cx="193.390656" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.760511,0.649325,0.649325,0.760511,119.15,264)" />
+			<ellipse id="Ellipse 11" rx="191.750351" ry="76.638580" cx="192.250351" cy="77.1385803" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.813532,-0.58152,-0.58152,0.813532,227.52,709.595)" />
+			<ellipse id="Ellipse 10" rx="191.750351" ry="76.638580" cx="192.250351" cy="77.1385803" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.999998,0.00191314,0.00191314,0.999998,266.5,502)" />
+			<ellipse id="Ellipse 12" rx="191.750488" ry="76.638649" cx="192.250488" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.422188,0.906508,-0.906508,0.422188,1362.46,267)" />
+			<ellipse id="Ellipse 15" rx="191.750351" ry="76.638580" cx="192.250351" cy="77.1385803" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(0.999998,0.00191314,-0.00191314,0.999998,1107.29,709)" />
+		</g>
+	</g>
+</svg>

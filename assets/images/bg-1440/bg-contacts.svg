@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1440 550" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440.000000" height="550.000000" fill="none">
+	<defs>
+		<linearGradient id="paint_linear_5" x1="1440" x2="12.0321045" y1="0" y2="555.226135" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(122.926,193.702,181.569)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(103,173,161)" offset="1" stop-opacity="1" />
+		</linearGradient>
+	</defs>
+	<rect id="contacts" width="1440.000000" height="550.000000" x="0.000000" y="0.000000" fill="url(#paint_linear_5)" />
+	<ellipse id="Ellipse 14" rx="224.500000" ry="64.000000" cx="225" cy="64.5" stroke="rgb(242.74,242.74,242.74)" stroke-width="1" transform="matrix(0.460997,-0.887402,0.887402,0.460997,-88,341.331)" />
+	<ellipse id="Ellipse 15" rx="167.693512" ry="35.564960" cx="168.193512" cy="36.0649605" stroke="rgb(242.74,242.74,242.74)" stroke-width="1" transform="matrix(0.284819,0.958581,-0.958581,0.284819,1440.14,-94)" />
+	<ellipse id="Ellipse 16" rx="217.267639" ry="80.323074" cx="217.767639" cy="80.8230743" stroke="rgb(242.74,242.74,242.74)" stroke-width="1" transform="matrix(0.284819,0.958581,-0.958581,0.284819,1470.95,-137)" />
+	<ellipse id="Ellipse 17" rx="217.267639" ry="80.323074" cx="217.767639" cy="80.8230743" stroke="rgb(242.74,242.74,242.74)" stroke-width="1" transform="matrix(0.284819,0.958581,-0.958581,0.284819,1420.95,-110)" />
+	<ellipse id="Ellipse 18" rx="254.643341" ry="66.289627" cx="255.143341" cy="66.7896271" stroke="rgb(242.74,242.74,242.74)" stroke-width="1" transform="matrix(-0.944474,0.328587,-0.328587,-0.944474,1076.85,495.162)" />
+	<ellipse id="Ellipse 19" rx="254.643341" ry="66.289627" cx="255.143341" cy="66.7896271" stroke="rgb(242.74,242.74,242.74)" stroke-width="1" transform="matrix(-0.728814,-0.684712,0.684712,-0.728814,299.904,702.754)" />
+</svg>

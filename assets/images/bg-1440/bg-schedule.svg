@@ -1,0 +1,29 @@
+<svg viewBox="0 0 1440 524" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440.000000" height="524.000000" fill="none">
+	<defs>
+		<clipPath id="clipPath_0">
+			<rect width="524.000000" height="524.000000" x="916.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<linearGradient id="paint_linear_0" x1="8.48034859" x2="970.999939" y1="261.999969" y2="261.999969" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(103,173,161)" offset="0" stop-opacity="0.5" />
+			<stop stop-color="rgb(239,241,240)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<clipPath id="clipPath_1">
+			<rect width="971.000000" height="524.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="schedule" width="1440.000000" height="524.000000" x="0.000000" y="0.000000" />
+	<g id="Frame 69" customFrame="url(#clipPath_0)">
+		<rect id="Frame 69" width="524.000000" height="524.000000" x="916.000000" y="0.000000" />
+	</g>
+	<g id="Frame 65" clip-path="url(#clipPath_1)" customFrame="url(#clipPath_1)">
+		<rect id="Frame 65" width="971.000000" height="524.000000" x="0.000000" y="0.000000" fill="url(#paint_linear_0)" />
+		<ellipse id="Ellipse 6" rx="124.500000" ry="76.638649" cx="125" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.760511,0.649325,0.649325,0.760511,75.9629,-93.9805)" />
+		<ellipse id="Ellipse 7" rx="250.165176" ry="154.187790" cx="250.665176" cy="154.68779" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.760511,0.649325,0.649325,0.760511,134.268,-243)" />
+		<ellipse id="Ellipse 8" rx="192.890656" ry="76.638649" cx="193.390656" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.760511,0.649325,0.649325,0.760511,901.152,-114)" />
+		<ellipse id="Ellipse 12" rx="192.890656" ry="76.638649" cx="193.390656" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.760511,0.649325,0.649325,0.760511,901.152,-197)" />
+		<ellipse id="Ellipse 13" rx="192.890656" ry="76.638649" cx="193.390656" cy="77.138649" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.760511,0.649325,0.649325,0.760511,710.15,1658)" />
+		<ellipse id="Ellipse 9" rx="192.890656" ry="175.333405" cx="193.390656" cy="175.833405" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.640307,-0.768119,-0.768119,0.640307,553.863,505.003)" />
+		<ellipse id="Ellipse 10" rx="168.791000" ry="153.421677" cx="169.291" cy="153.921677" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.640307,-0.768119,-0.768119,0.640307,520.203,533.064)" />
+		<ellipse id="Ellipse 11" rx="147.699188" ry="134.244720" cx="148.199188" cy="134.74472" stroke="rgb(103,173,161)" stroke-opacity="0.400000006" stroke-width="1" transform="matrix(-0.640307,-0.768119,-0.768119,0.640307,490.742,557.622)" />
+	</g>
+</svg>

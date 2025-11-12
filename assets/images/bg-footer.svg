@@ -1,0 +1,15 @@
+<svg viewBox="0 0 375 541" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.000000" height="541.000000" fill="none">
+	<defs>
+		<clipPath id="clipPath_24">
+			<rect width="375.000000" height="541.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="footer" width="375.000000" height="541.000000" x="0.000000" y="0.000000" />
+	<g id="Frame 84" customFrame="url(#clipPath_24)">
+		<rect id="Frame 84" width="375.000000" height="541.000000" x="0.000000" y="0.000000" fill="rgb(103,173,161)" />
+		<ellipse id="Ellipse 10" rx="191.783020" ry="40.708588" cx="192.28302" cy="41.2085876" stroke="rgb(242.74,242.74,242.74)" stroke-opacity="0.5" stroke-width="1" transform="matrix(-0.263552,0.964645,0.841172,0.540767,367.583,195.461)" />
+		<ellipse id="Ellipse 11" rx="187.927078" ry="42.147217" cx="188.427078" cy="42.6472168" stroke="rgb(242.74,242.74,242.74)" stroke-opacity="0.5" stroke-width="1" transform="matrix(-0.320765,-0.947159,-0.782059,0.623204,434.587,328.941)" />
+		<ellipse id="Ellipse 12" rx="144.104813" ry="39.310520" cx="144.604813" cy="39.8105202" stroke="rgb(242.74,242.74,242.74)" stroke-opacity="0.5" stroke-width="1" transform="matrix(0.43578,-0.900053,0.873478,0.486864,-80.5787,473.304)" />
+		<ellipse id="Ellipse 13" rx="144.720184" ry="39.126022" cx="145.220184" cy="39.6260223" stroke="rgb(242.74,242.74,242.74)" stroke-opacity="0.5" stroke-width="1" transform="matrix(0.363831,0.931465,-0.912035,0.410112,-10.7194,375.962)" />
+	</g>
+</svg>
